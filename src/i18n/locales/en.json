@@ -1,0 +1,413 @@
+{
+  "app": {
+    "name": "Chainfolio",
+    "tagline": "Open-source crypto portfolio intelligence"
+  },
+  "nav": {
+    "overview": "Overview",
+    "portfolio": "Portfolio",
+    "assets": "Assets",
+    "transactions": "Transactions",
+    "analytics": "Analytics",
+    "defi": "DeFi & Staking",
+    "insights": "Insights",
+    "risk": "Risk",
+    "taxes": "Taxes",
+    "alerts": "Alerts",
+    "manage": "Manage",
+    "wallets": "Wallets",
+    "settings": "Settings"
+  },
+  "topbar": {
+    "search": "Search or jump to…",
+    "sync": "Sync now",
+    "privacyOn": "Hide balances",
+    "privacyOff": "Show balances",
+    "addWallet": "Add wallet"
+  },
+  "command": {
+    "placeholder": "Type a command or search…",
+    "empty": "No results found.",
+    "navigation": "Navigation",
+    "actions": "Actions",
+    "toggleTheme": "Toggle theme",
+    "togglePrivacy": "Toggle privacy mode"
+  },
+  "pages": {
+    "portfolio": {
+      "title": "Portfolio",
+      "description": "Total value, performance and allocation across all your wallets.",
+      "totalValue": "Total portfolio value"
+    },
+    "assets": {
+      "title": "Assets",
+      "description": "Every token you hold, with cost basis and PnL."
+    },
+    "transactions": {
+      "title": "Transactions",
+      "description": "Unified history across every chain."
+    },
+    "analytics": {
+      "title": "Analytics",
+      "description": "Allocation, realized and unrealized PnL, and benchmarks."
+    },
+    "defi": {
+      "title": "DeFi & Staking",
+      "description": "Lending, liquidity and staking positions with yield."
+    },
+    "risk": {
+      "title": "Risk",
+      "description": "Concentration, depeg exposure, suspicious tokens and approvals."
+    },
+    "taxes": {
+      "title": "Taxes",
+      "description": "Brazilian income tax reports (IR): monthly exemption, capital gains and annual holdings."
+    },
+    "alerts": {
+      "title": "Alerts",
+      "description": "Price, portfolio and on-chain activity alerts."
+    },
+    "wallets": {
+      "title": "Wallets",
+      "description": "Watch-only addresses on EVM chains, Solana and Bitcoin."
+    },
+    "settings": {
+      "title": "Settings",
+      "description": "Preferences, data sources and security."
+    }
+  },
+  "empty": {
+    "noWallets": "No wallets yet",
+    "noWalletsHint": "Add a public address, ENS/SNS name or xpub to start tracking. Chainfolio never asks for private keys.",
+    "comingSoon": "This section is under construction."
+  },
+  "settings": {
+    "general": "General",
+    "language": "Language",
+    "languageHint": "Interface language.",
+    "theme": "Theme",
+    "themeHint": "Dark is the default.",
+    "themeDark": "Dark",
+    "themeLight": "Light",
+    "themeSystem": "System",
+    "currency": "Base currency",
+    "currencyHint": "All values are converted to this currency.",
+    "modules": "Modules",
+    "taxModule": "Tax module",
+    "taxModuleHint": "Enables Brazilian tax reports (IR). Estimates only, not a substitute for an accountant.",
+    "demoMode": "Demo mode",
+    "demoModeHint": "Fill the app with a sample portfolio to explore every screen.",
+    "help": "Help",
+    "tourHint": "A one-minute walkthrough of the app.",
+    "welcomeHint": "Run the first-time setup again."
+  },
+  "sidebar": {
+    "watchOnly": "Watch-only",
+    "local": "Stored locally",
+    "synced": "Synced just now",
+    "collapse": "Collapse sidebar",
+    "expand": "Expand sidebar"
+  },
+  "onboarding": {
+    "eyebrow": "Open source · 100% local",
+    "title": "Your entire on-chain wealth.",
+    "titleAccent": "One calm place.",
+    "subtitle": "Track wallets across Ethereum, its L2s, Solana and Bitcoin. Real-time PnL, risk insights and tax reports, without giving up your keys or your privacy.",
+    "addWallet": "Add your first wallet",
+    "exploreDemo": "Explore with demo data",
+    "chipWatchOnly": "Watch-only, never your keys",
+    "chipLocal": "Data stays on your device",
+    "chipOpenSource": "MIT licensed"
+  },
+  "dashboard": {
+    "totalValue": "Total portfolio value",
+    "today": "today",
+    "allTime": "All-time PnL",
+    "costBasis": "Cost basis",
+    "allocation": "Allocation",
+    "byAsset": "By asset",
+    "byChain": "By chain",
+    "topAssets": "Top assets",
+    "viewAll": "View all",
+    "risk": "Risk score",
+    "riskLow": "Low",
+    "riskModerate": "Moderate",
+    "riskHigh": "High",
+    "riskHint": "Based on concentration, stablecoin exposure and open approvals.",
+    "factors": {
+      "concentration": "Concentration",
+      "stablecoins": "Stablecoin depeg",
+      "approvals": "Open approvals"
+    },
+    "recentActivity": "Recent activity",
+    "activity": {
+      "received": "Received",
+      "sent": "Sent",
+      "swap": "Swapped",
+      "staked": "Staked"
+    },
+    "columns": {
+      "asset": "Asset",
+      "price": "Price",
+      "holdings": "Holdings",
+      "value": "Value",
+      "change": "24h",
+      "trend": "7d"
+    },
+    "demoBanner": "You are viewing demo data.",
+    "exitDemo": "Exit demo",
+    "minutesAgo": "{{count}} min ago",
+    "hoursAgo": "{{count}} h ago",
+    "daysAgo": "{{count}} d ago",
+    "assetsCount": "{{count}} assets",
+    "chainsCount": "across {{count}} chains",
+    "noAssets": "No priced assets yet. Balances appear here after the first sync.",
+    "other": "Other",
+    "total": "Total",
+    "updated": "Updated {{when}}",
+    "historySoon": "Performance history arrives with transaction sync.",
+    "walletsCount_one": "{{count}} wallet",
+    "walletsCount_other": "{{count}} wallets",
+    "manageWallets": "Manage",
+    "unpriced": "Hidden tokens",
+    "unpricedCount_one": "{{count}} without a price",
+    "unpricedCount_other": "{{count}} without a price",
+    "locked": "{{amount}} locked as reserve"
+  },
+  "market": {
+    "title": "Market mood",
+    "index": "Crypto Fear & Greed Index",
+    "updatesIn_one": "updates in {{count}} hour",
+    "updatesIn_other": "updates in {{count}} hours",
+    "yesterday": "Yesterday",
+    "lastWeek": "7d ago",
+    "lastMonth": "30d ago",
+    "days_one": "Last {{count}} day",
+    "days_other": "Last {{count}} days",
+    "unavailable": "Couldn't load the market mood. Check your connection.",
+    "retry": "Try again",
+    "levels": {
+      "extremeFear": "Extreme fear",
+      "fear": "Fear",
+      "neutral": "Neutral",
+      "greed": "Greed",
+      "extremeGreed": "Extreme greed"
+    }
+  },
+  "filters": {
+    "period": "Period",
+    "allAssets": "All assets",
+    "assetsSelected_one": "{{count}} asset",
+    "assetsSelected_other": "{{count}} assets",
+    "selectedValue": "Value of selected assets",
+    "custom": "Dates",
+    "pickDates": "Pick a start and end date",
+    "apply": "Apply",
+    "inPeriod": "in the period",
+    "ranges": {
+      "1D": "today",
+      "1W": "this week",
+      "1M": "this month",
+      "3M": "in 3 months",
+      "1Y": "this year",
+      "ALL": "all time"
+    }
+  },
+  "welcome": {
+    "skip": "Skip",
+    "back": "Back",
+    "next": "Next",
+    "start": "Get started",
+    "show": "Show welcome screen",
+    "welcome": {
+      "title": "Welcome to Chainfolio",
+      "subtitle": "Your whole on-chain portfolio in one calm, private place. Let's set things up — it takes less than a minute.",
+      "chains": {
+        "title": "Every chain",
+        "body": "Ethereum, L2s, Solana, Bitcoin, TRON and XRP."
+      },
+      "pnl": {
+        "title": "Real PnL",
+        "body": "FIFO, LIFO or average cost, always up to date."
+      },
+      "risk": {
+        "title": "Risk insights",
+        "body": "Concentration, depegs, scams and approvals."
+      }
+    },
+    "privacy": {
+      "title": "Private by design",
+      "subtitle": "Chainfolio works without an account and never touches your funds.",
+      "watchOnly": {
+        "title": "Watch-only",
+        "body": "You add public addresses. We never ask for private keys or seed phrases and can't move funds."
+      },
+      "local": {
+        "title": "Stays on your device",
+        "body": "Wallets, balances and settings live in a local database. No servers, no telemetry."
+      },
+      "openSource": {
+        "title": "Open source",
+        "body": "MIT licensed. Anyone can read, audit and improve the code."
+      }
+    },
+    "personalize": {
+      "title": "Make it yours",
+      "subtitle": "You can change any of this later in Settings.",
+      "preview": "Live preview"
+    },
+    "modules": {
+      "title": "Optional modules",
+      "subtitle": "Turn on only what you need.",
+      "taxBody": "Brazilian income tax (IR) reports: monthly R$ 35k exemption, capital gains and annual holdings. Estimates only.",
+      "later": "More modules (alerts, DeFi) arrive as the app grows.",
+      "previewTitle": "Monthly crypto sales",
+      "previewSubtitle": "Sales up to R$ 35k a month are exempt from income tax.",
+      "exempt": "Exempt",
+      "taxable": "Taxable"
+    },
+    "ready": {
+      "title": "You're all set",
+      "subtitle": "How would you like to start?",
+      "wallet": {
+        "title": "Add your first wallet",
+        "body": "Paste a public address, ENS name or xpub."
+      },
+      "tour": {
+        "title": "Take a quick tour",
+        "body": "See every part of the app in about a minute."
+      },
+      "demo": {
+        "title": "Explore with demo data",
+        "body": "Try the dashboard with a sample portfolio."
+      }
+    },
+    "steps": "Setup steps",
+    "keyboardHint": "Tip: use ← → to move between steps",
+    "stepLabels": {
+      "welcome": "Welcome",
+      "privacy": "Privacy",
+      "personalize": "Personalize",
+      "modules": "Modules",
+      "ready": "Start"
+    }
+  },
+  "tour": {
+    "start": "Take the tour",
+    "finish": "Finish",
+    "close": "Close tour",
+    "progress": "{{current}} of {{total}}",
+    "steps": {
+      "navigation": {
+        "title": "Navigation",
+        "body": "Everything lives here: portfolio, assets, transactions, DeFi, analytics, risk and alerts. Collapse it at the bottom for more room."
+      },
+      "search": {
+        "title": "Search and commands",
+        "body": "Press Ctrl K anywhere to jump to a page or run an action like switching theme or hiding balances."
+      },
+      "privacy": {
+        "title": "Privacy mode",
+        "body": "One click hides every balance. Handy for screen sharing or working in public."
+      },
+      "portfolio": {
+        "title": "Your portfolio",
+        "body": "Total value and performance over time. Hover the chart to see the value on any day."
+      },
+      "filters": {
+        "title": "Periods and filters",
+        "body": "Switch the period, pick specific dates, or narrow the chart down to the assets you care about."
+      },
+      "risk": {
+        "title": "Risk score",
+        "body": "A 0–100 score built from concentration, stablecoin depeg exposure and open token approvals."
+      },
+      "mood": {
+        "title": "Market mood",
+        "body": "Today's crypto Fear & Greed index, compared with yesterday, last week and last month."
+      },
+      "wallets": {
+        "title": "Your wallets",
+        "body": "Add public addresses here. Chainfolio reads balances and history — it never asks for keys."
+      },
+      "settings": {
+        "title": "Settings",
+        "body": "Language, theme, base currency, optional modules, and this tour whenever you need it again."
+      }
+    }
+  },
+  "updates": {
+    "title": "Updates",
+    "version": "Chainfolio v{{version}}",
+    "checkNow": "Check now",
+    "checking": "Checking for updates…",
+    "upToDate": "You're on the latest version",
+    "available": "Chainfolio {{version}} is available",
+    "availableHint": "A new version is ready to install.",
+    "install": "Update and restart",
+    "later": "Later",
+    "downloading": "Downloading update…",
+    "restarting": "Installing and restarting…",
+    "failed": "Couldn't check for updates: {{error}}",
+    "never": "Not checked yet",
+    "lastChecked": "Last checked at {{time}}",
+    "auto": "Check automatically",
+    "autoHint": "Look for new releases on startup and every few hours.",
+    "desktopOnly": "Updates are available in the desktop app."
+  },
+  "wallets": {
+    "addTitle": "Add a wallet",
+    "addDescription": "Paste a public address, an ENS or SNS name, or a Bitcoin extended public key.",
+    "addressLabel": "Address, name or xpub",
+    "nameLabel": "Name",
+    "namePlaceholder": "Optional, e.g. Cold storage",
+    "supported": "EVM (0x… or .eth), Solana (base58 or .sol), Bitcoin (address or xpub/ypub/zpub), TRON (T…) and XRP Ledger (r… or X…).",
+    "watchOnlyNote": "Watch-only: Chainfolio only reads public balances. Never paste a seed phrase or private key.",
+    "families": {
+      "evm": "EVM",
+      "solana": "Solana",
+      "bitcoin": "Bitcoin",
+      "tron": "TRON",
+      "xrpl": "XRP Ledger"
+    },
+    "kinds": {
+      "address": "{{family}} address",
+      "ens": "ENS name",
+      "sns": "SNS name",
+      "xpub": "Bitcoin extended key"
+    },
+    "scansChains_one": "Scans {{chains}}",
+    "scansChains_other": "Scans {{count}} chains: {{chains}}",
+    "cancel": "Cancel",
+    "save": "Save",
+    "resolving": "Resolving…",
+    "added": "{{label}} added",
+    "loadingBalances": "Loading balances in the background.",
+    "syncing": "Syncing…",
+    "syncFailed": "Couldn't refresh balances",
+    "syncPartial_one": "{{count}} source failed to refresh; showing its last known balances.",
+    "syncPartial_other": "{{count}} sources failed to refresh; showing their last known balances.",
+    "neverSynced": "Not synced yet",
+    "copyAddress": "Copy address",
+    "actions": "Wallet actions",
+    "refresh": "Refresh",
+    "rename": "Rename",
+    "renameTitle": "Rename wallet",
+    "remove": "Remove",
+    "removeTitle": "Remove {{label}}?",
+    "removeDescription": "Its balances are deleted from this device. You can add the address again at any time.",
+    "removed": "{{label}} removed",
+    "desktopOnly": "Wallets are stored by the desktop app. Run Chainfolio with `pnpm tauri dev` to add one."
+  },
+  "errors": {
+    "invalidAddress": "Not a valid EVM, Solana, Bitcoin, TRON or XRP Ledger address.",
+    "badChecksum": "Checksum mismatch. Check for typos in the address.",
+    "nameNotFound": "This name doesn't resolve to an address.",
+    "duplicate": "This wallet is already being tracked.",
+    "notFound": "Wallet not found.",
+    "emptyLabel": "The name can't be empty.",
+    "network": "Network error. Check your connection and try again.",
+    "storage": "Couldn't save to the local database.",
+    "unknown": "Something went wrong."
+  }
+}

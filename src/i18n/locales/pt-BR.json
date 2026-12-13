@@ -1,0 +1,413 @@
+{
+  "app": {
+    "name": "Chainfolio",
+    "tagline": "Inteligência open source para seu portfólio cripto"
+  },
+  "nav": {
+    "overview": "Visão geral",
+    "portfolio": "Portfólio",
+    "assets": "Ativos",
+    "transactions": "Transações",
+    "analytics": "Analytics",
+    "defi": "DeFi e Staking",
+    "insights": "Insights",
+    "risk": "Risco",
+    "taxes": "Impostos",
+    "alerts": "Alertas",
+    "manage": "Gerenciar",
+    "wallets": "Carteiras",
+    "settings": "Configurações"
+  },
+  "topbar": {
+    "search": "Buscar ou ir para…",
+    "sync": "Sincronizar agora",
+    "privacyOn": "Ocultar saldos",
+    "privacyOff": "Mostrar saldos",
+    "addWallet": "Adicionar carteira"
+  },
+  "command": {
+    "placeholder": "Digite um comando ou busque…",
+    "empty": "Nenhum resultado.",
+    "navigation": "Navegação",
+    "actions": "Ações",
+    "toggleTheme": "Alternar tema",
+    "togglePrivacy": "Alternar modo privacidade"
+  },
+  "pages": {
+    "portfolio": {
+      "title": "Portfólio",
+      "description": "Valor total, desempenho e alocação de todas as suas carteiras.",
+      "totalValue": "Valor total do portfólio"
+    },
+    "assets": {
+      "title": "Ativos",
+      "description": "Todos os tokens que você possui, com custo médio e PnL."
+    },
+    "transactions": {
+      "title": "Transações",
+      "description": "Histórico unificado de todas as redes."
+    },
+    "analytics": {
+      "title": "Analytics",
+      "description": "Alocação, PnL realizado e não realizado, e benchmarks."
+    },
+    "defi": {
+      "title": "DeFi e Staking",
+      "description": "Posições de empréstimo, liquidez e staking com rendimento."
+    },
+    "risk": {
+      "title": "Risco",
+      "description": "Concentração, exposição a depeg, tokens suspeitos e aprovações."
+    },
+    "taxes": {
+      "title": "Impostos",
+      "description": "Relatórios de IR: isenção mensal, ganho de capital e bens e direitos."
+    },
+    "alerts": {
+      "title": "Alertas",
+      "description": "Alertas de preço, portfólio e atividade on-chain."
+    },
+    "wallets": {
+      "title": "Carteiras",
+      "description": "Endereços somente leitura em redes EVM, Solana e Bitcoin."
+    },
+    "settings": {
+      "title": "Configurações",
+      "description": "Preferências, fontes de dados e segurança."
+    }
+  },
+  "empty": {
+    "noWallets": "Nenhuma carteira ainda",
+    "noWalletsHint": "Adicione um endereço público, nome ENS/SNS ou xpub para começar. O Chainfolio nunca pede chaves privadas.",
+    "comingSoon": "Esta seção está em construção."
+  },
+  "settings": {
+    "general": "Geral",
+    "language": "Idioma",
+    "languageHint": "Idioma da interface.",
+    "theme": "Tema",
+    "themeHint": "Escuro é o padrão.",
+    "themeDark": "Escuro",
+    "themeLight": "Claro",
+    "themeSystem": "Sistema",
+    "currency": "Moeda base",
+    "currencyHint": "Todos os valores são convertidos para esta moeda.",
+    "modules": "Módulos",
+    "taxModule": "Módulo de impostos",
+    "taxModuleHint": "Ativa os relatórios de IR. São estimativas e não substituem um contador.",
+    "demoMode": "Modo demo",
+    "demoModeHint": "Preenche o app com um portfólio de exemplo para explorar todas as telas.",
+    "help": "Ajuda",
+    "tourHint": "Um passeio de um minuto pelo app.",
+    "welcomeHint": "Refaz a configuração inicial."
+  },
+  "sidebar": {
+    "watchOnly": "Somente leitura",
+    "local": "Dados locais",
+    "synced": "Sincronizado agora",
+    "collapse": "Recolher menu",
+    "expand": "Expandir menu"
+  },
+  "onboarding": {
+    "eyebrow": "Open source · 100% local",
+    "title": "Todo o seu patrimônio on-chain.",
+    "titleAccent": "Em um só lugar.",
+    "subtitle": "Acompanhe carteiras em Ethereum, suas L2s, Solana e Bitcoin. PnL em tempo real, análise de risco e relatórios de IR, sem abrir mão das suas chaves ou da sua privacidade.",
+    "addWallet": "Adicionar primeira carteira",
+    "exploreDemo": "Explorar com dados demo",
+    "chipWatchOnly": "Somente leitura, nunca suas chaves",
+    "chipLocal": "Dados ficam no seu dispositivo",
+    "chipOpenSource": "Licença MIT"
+  },
+  "dashboard": {
+    "totalValue": "Valor total do portfólio",
+    "today": "hoje",
+    "allTime": "PnL total",
+    "costBasis": "Custo de aquisição",
+    "allocation": "Alocação",
+    "byAsset": "Por ativo",
+    "byChain": "Por rede",
+    "topAssets": "Principais ativos",
+    "viewAll": "Ver todos",
+    "risk": "Score de risco",
+    "riskLow": "Baixo",
+    "riskModerate": "Moderado",
+    "riskHigh": "Alto",
+    "riskHint": "Baseado em concentração, exposição a stablecoins e aprovações abertas.",
+    "factors": {
+      "concentration": "Concentração",
+      "stablecoins": "Depeg de stablecoin",
+      "approvals": "Aprovações abertas"
+    },
+    "recentActivity": "Atividade recente",
+    "activity": {
+      "received": "Recebido",
+      "sent": "Enviado",
+      "swap": "Swap",
+      "staked": "Staking"
+    },
+    "columns": {
+      "asset": "Ativo",
+      "price": "Preço",
+      "holdings": "Quantidade",
+      "value": "Valor",
+      "change": "24h",
+      "trend": "7d"
+    },
+    "demoBanner": "Você está vendo dados de demonstração.",
+    "exitDemo": "Sair do demo",
+    "minutesAgo": "há {{count}} min",
+    "hoursAgo": "há {{count}} h",
+    "daysAgo": "há {{count}} d",
+    "assetsCount": "{{count}} ativos",
+    "chainsCount": "em {{count}} redes",
+    "noAssets": "Nenhum ativo com preço ainda. Os saldos aparecem aqui após a primeira sincronização.",
+    "other": "Outros",
+    "total": "Total",
+    "updated": "Atualizado {{when}}",
+    "historySoon": "O histórico de desempenho chega com a sincronização de transações.",
+    "walletsCount_one": "{{count}} carteira",
+    "walletsCount_other": "{{count}} carteiras",
+    "manageWallets": "Gerenciar",
+    "unpriced": "Tokens ocultos",
+    "unpricedCount_one": "{{count}} sem preço",
+    "unpricedCount_other": "{{count}} sem preço",
+    "locked": "{{amount}} bloqueado como reserva"
+  },
+  "market": {
+    "title": "Mood do mercado",
+    "index": "Índice Fear & Greed de cripto",
+    "updatesIn_one": "atualiza em {{count}} hora",
+    "updatesIn_other": "atualiza em {{count}} horas",
+    "yesterday": "Ontem",
+    "lastWeek": "Há 7 dias",
+    "lastMonth": "Há 30 dias",
+    "days_one": "Último {{count}} dia",
+    "days_other": "Últimos {{count}} dias",
+    "unavailable": "Não foi possível carregar o mood do mercado. Verifique sua conexão.",
+    "retry": "Tentar de novo",
+    "levels": {
+      "extremeFear": "Medo extremo",
+      "fear": "Medo",
+      "neutral": "Neutro",
+      "greed": "Ganância",
+      "extremeGreed": "Ganância extrema"
+    }
+  },
+  "filters": {
+    "period": "Período",
+    "allAssets": "Todos os ativos",
+    "assetsSelected_one": "{{count}} ativo",
+    "assetsSelected_other": "{{count}} ativos",
+    "selectedValue": "Valor dos ativos selecionados",
+    "custom": "Datas",
+    "pickDates": "Escolha a data inicial e final",
+    "apply": "Aplicar",
+    "inPeriod": "no período",
+    "ranges": {
+      "1D": "hoje",
+      "1W": "na semana",
+      "1M": "no mês",
+      "3M": "em 3 meses",
+      "1Y": "no ano",
+      "ALL": "desde o início"
+    }
+  },
+  "welcome": {
+    "skip": "Pular",
+    "back": "Voltar",
+    "next": "Próximo",
+    "start": "Começar",
+    "show": "Mostrar boas-vindas",
+    "welcome": {
+      "title": "Bem-vindo ao Chainfolio",
+      "subtitle": "Todo o seu portfólio on-chain em um lugar tranquilo e privado. Vamos configurar tudo — leva menos de um minuto.",
+      "chains": {
+        "title": "Todas as redes",
+        "body": "Ethereum, L2s, Solana, Bitcoin, TRON e XRP."
+      },
+      "pnl": {
+        "title": "PnL real",
+        "body": "FIFO, LIFO ou custo médio, sempre atualizado."
+      },
+      "risk": {
+        "title": "Análise de risco",
+        "body": "Concentração, depegs, golpes e aprovações."
+      }
+    },
+    "privacy": {
+      "title": "Privado por padrão",
+      "subtitle": "O Chainfolio funciona sem conta e nunca toca nos seus fundos.",
+      "watchOnly": {
+        "title": "Somente leitura",
+        "body": "Você adiciona endereços públicos. Nunca pedimos chave privada ou seed phrase e não conseguimos mover fundos."
+      },
+      "local": {
+        "title": "Fica no seu dispositivo",
+        "body": "Carteiras, saldos e configurações ficam em um banco local. Sem servidores, sem telemetria."
+      },
+      "openSource": {
+        "title": "Open source",
+        "body": "Licença MIT. Qualquer pessoa pode ler, auditar e melhorar o código."
+      }
+    },
+    "personalize": {
+      "title": "Do seu jeito",
+      "subtitle": "Dá para mudar tudo isso depois em Configurações.",
+      "preview": "Prévia ao vivo"
+    },
+    "modules": {
+      "title": "Módulos opcionais",
+      "subtitle": "Ative só o que você precisa.",
+      "taxBody": "Relatórios de IR: isenção mensal de R$ 35 mil, ganho de capital e bens e direitos. São estimativas.",
+      "later": "Mais módulos (alertas, DeFi) chegam conforme o app evolui.",
+      "previewTitle": "Vendas mensais de cripto",
+      "previewSubtitle": "Vendas de até R$ 35 mil por mês são isentas de IR.",
+      "exempt": "Isento",
+      "taxable": "Tributável"
+    },
+    "ready": {
+      "title": "Tudo pronto",
+      "subtitle": "Como você quer começar?",
+      "wallet": {
+        "title": "Adicionar primeira carteira",
+        "body": "Cole um endereço público, nome ENS ou xpub."
+      },
+      "tour": {
+        "title": "Fazer um tour rápido",
+        "body": "Conheça cada parte do app em cerca de um minuto."
+      },
+      "demo": {
+        "title": "Explorar com dados demo",
+        "body": "Teste o dashboard com um portfólio de exemplo."
+      }
+    },
+    "steps": "Etapas da configuração",
+    "keyboardHint": "Dica: use ← → para navegar entre as etapas",
+    "stepLabels": {
+      "welcome": "Boas-vindas",
+      "privacy": "Privacidade",
+      "personalize": "Personalizar",
+      "modules": "Módulos",
+      "ready": "Começar"
+    }
+  },
+  "tour": {
+    "start": "Fazer o tour",
+    "finish": "Concluir",
+    "close": "Fechar tour",
+    "progress": "{{current}} de {{total}}",
+    "steps": {
+      "navigation": {
+        "title": "Navegação",
+        "body": "Tudo fica aqui: portfólio, ativos, transações, DeFi, analytics, risco e alertas. Recolha o menu lá embaixo para ganhar espaço."
+      },
+      "search": {
+        "title": "Busca e comandos",
+        "body": "Aperte Ctrl K em qualquer lugar para ir a uma página ou executar ações como trocar o tema ou ocultar saldos."
+      },
+      "privacy": {
+        "title": "Modo privacidade",
+        "body": "Um clique esconde todos os saldos. Útil para compartilhar a tela ou usar em público."
+      },
+      "portfolio": {
+        "title": "Seu portfólio",
+        "body": "Valor total e desempenho ao longo do tempo. Passe o mouse no gráfico para ver o valor em qualquer dia."
+      },
+      "filters": {
+        "title": "Períodos e filtros",
+        "body": "Troque o período, escolha datas específicas ou filtre o gráfico pelos ativos que importam."
+      },
+      "risk": {
+        "title": "Score de risco",
+        "body": "Uma nota de 0 a 100 baseada em concentração, exposição a depeg de stablecoins e aprovações abertas."
+      },
+      "mood": {
+        "title": "Mood do mercado",
+        "body": "O índice Fear & Greed de cripto de hoje, comparado com ontem, a semana e o mês passados."
+      },
+      "wallets": {
+        "title": "Suas carteiras",
+        "body": "Adicione endereços públicos aqui. O Chainfolio lê saldos e histórico — nunca pede chaves."
+      },
+      "settings": {
+        "title": "Configurações",
+        "body": "Idioma, tema, moeda base, módulos opcionais e este tour sempre que você precisar."
+      }
+    }
+  },
+  "updates": {
+    "title": "Atualizações",
+    "version": "Chainfolio v{{version}}",
+    "checkNow": "Verificar agora",
+    "checking": "Procurando atualizações…",
+    "upToDate": "Você está na versão mais recente",
+    "available": "Chainfolio {{version}} está disponível",
+    "availableHint": "Uma nova versão está pronta para instalar.",
+    "install": "Atualizar e reiniciar",
+    "later": "Depois",
+    "downloading": "Baixando atualização…",
+    "restarting": "Instalando e reiniciando…",
+    "failed": "Não foi possível verificar atualizações: {{error}}",
+    "never": "Ainda não verificado",
+    "lastChecked": "Última verificação às {{time}}",
+    "auto": "Verificar automaticamente",
+    "autoHint": "Procura novas versões ao abrir o app e a cada poucas horas.",
+    "desktopOnly": "Atualizações ficam disponíveis no app desktop."
+  },
+  "wallets": {
+    "addTitle": "Adicionar carteira",
+    "addDescription": "Cole um endereço público, um nome ENS ou SNS, ou uma chave pública estendida de Bitcoin.",
+    "addressLabel": "Endereço, nome ou xpub",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Opcional, ex.: Cold storage",
+    "supported": "EVM (0x… ou .eth), Solana (base58 ou .sol), Bitcoin (endereço ou xpub/ypub/zpub), TRON (T…) e XRP Ledger (r… ou X…).",
+    "watchOnlyNote": "Somente leitura: o Chainfolio só lê saldos públicos. Nunca cole uma seed phrase ou chave privada.",
+    "families": {
+      "evm": "EVM",
+      "solana": "Solana",
+      "bitcoin": "Bitcoin",
+      "tron": "TRON",
+      "xrpl": "XRP Ledger"
+    },
+    "kinds": {
+      "address": "Endereço {{family}}",
+      "ens": "Nome ENS",
+      "sns": "Nome SNS",
+      "xpub": "Chave estendida Bitcoin"
+    },
+    "scansChains_one": "Escaneia {{chains}}",
+    "scansChains_other": "Escaneia {{count}} redes: {{chains}}",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "resolving": "Resolvendo…",
+    "added": "{{label}} adicionada",
+    "loadingBalances": "Carregando saldos em segundo plano.",
+    "syncing": "Sincronizando…",
+    "syncFailed": "Não foi possível atualizar os saldos",
+    "syncPartial_one": "{{count}} fonte falhou ao atualizar; exibindo os últimos saldos conhecidos.",
+    "syncPartial_other": "{{count}} fontes falharam ao atualizar; exibindo os últimos saldos conhecidos.",
+    "neverSynced": "Ainda não sincronizada",
+    "copyAddress": "Copiar endereço",
+    "actions": "Ações da carteira",
+    "refresh": "Atualizar",
+    "rename": "Renomear",
+    "renameTitle": "Renomear carteira",
+    "remove": "Remover",
+    "removeTitle": "Remover {{label}}?",
+    "removeDescription": "Os saldos dela são apagados deste dispositivo. Você pode adicionar o endereço de novo quando quiser.",
+    "removed": "{{label}} removida",
+    "desktopOnly": "As carteiras ficam no app desktop. Rode o Chainfolio com `pnpm tauri dev` para adicionar uma."
+  },
+  "errors": {
+    "invalidAddress": "Não é um endereço EVM, Solana, Bitcoin, TRON ou XRP Ledger válido.",
+    "badChecksum": "Checksum inválido. Confira se há erros de digitação no endereço.",
+    "nameNotFound": "Este nome não aponta para nenhum endereço.",
+    "duplicate": "Esta carteira já está sendo acompanhada.",
+    "notFound": "Carteira não encontrada.",
+    "emptyLabel": "O nome não pode ficar vazio.",
+    "network": "Erro de rede. Verifique sua conexão e tente de novo.",
+    "storage": "Não foi possível salvar no banco de dados local.",
+    "unknown": "Algo deu errado."
+  }
+}

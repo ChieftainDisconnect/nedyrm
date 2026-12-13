@@ -1,0 +1,213 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/jetbrains-mono";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Surfaces are solid, neutral greys. Brand colors are reserved for primary
+ * actions and states:
+ *   blue #1E6BFF  primary actions, active navigation, focus, links
+ *   mint #19E3A1  gains and positive states
+ *   sky  #9CC9FF  secondary data series
+ * Pure black and pure white are never used.
+ */
+:root {
+  --radius: 0.875rem;
+
+  --background: #f2f2f4;
+  --foreground: #1d1e21;
+  --card: #fafafb;
+  --card-foreground: #1d1e21;
+  --popover: #fbfbfc;
+  --popover-foreground: #1d1e21;
+  --primary: #1e6bff;
+  --primary-foreground: #f5f7fa;
+  --secondary: #e9e9ec;
+  --secondary-foreground: #1d1e21;
+  --muted: #ededf0;
+  --muted-foreground: #686a72;
+  --accent: #e9e9ec;
+  --accent-foreground: #1d1e21;
+  --destructive: #d93a57;
+  --border: #e1e1e5;
+  --input: #d9d9de;
+  --ring: #1e6bff;
+
+  --success: #0e9f73;
+  --warning: #c77d00;
+  --danger: #d93a57;
+
+  --chart-1: #1e6bff;
+  --chart-2: #19e3a1;
+  --chart-3: #9cc9ff;
+  --chart-4: #8b6dff;
+  --chart-5: #f5a524;
+
+  --sidebar: #fafafb;
+  --sidebar-foreground: #1d1e21;
+  --sidebar-primary: #1e6bff;
+  --sidebar-primary-foreground: #f5f7fa;
+  --sidebar-accent: #ededf0;
+  --sidebar-accent-foreground: #1d1e21;
+  --sidebar-border: #e1e1e5;
+  --sidebar-ring: #1e6bff;
+
+  --surface-shadow: 0 1px 2px rgb(29 30 33 / 0.04), 0 4px 12px -6px rgb(29 30 33 / 0.08);
+  --raised-shadow: 0 2px 4px rgb(29 30 33 / 0.05), 0 16px 40px -12px rgb(29 30 33 / 0.18);
+}
+
+.dark {
+  --background: #141517;
+  --foreground: #ecedef;
+  --card: #1c1d20;
+  --card-foreground: #ecedef;
+  --popover: #222326;
+  --popover-foreground: #ecedef;
+  --primary: #1e6bff;
+  --primary-foreground: #f5f7fa;
+  --secondary: #26272b;
+  --secondary-foreground: #ecedef;
+  --muted: #232427;
+  --muted-foreground: #9b9da4;
+  --accent: #26272b;
+  --accent-foreground: #ecedef;
+  --destructive: #f0506e;
+  --border: #2b2c30;
+  --input: #313237;
+  --ring: #1e6bff;
+
+  --success: #19e3a1;
+  --warning: #f5a524;
+  --danger: #f0506e;
+
+  --chart-1: #1e6bff;
+  --chart-2: #19e3a1;
+  --chart-3: #9cc9ff;
+  --chart-4: #8b6dff;
+  --chart-5: #f5a524;
+
+  --sidebar: #1a1b1e;
+  --sidebar-foreground: #ecedef;
+  --sidebar-primary: #1e6bff;
+  --sidebar-primary-foreground: #f5f7fa;
+  --sidebar-accent: #26272b;
+  --sidebar-accent-foreground: #ecedef;
+  --sidebar-border: #2b2c30;
+  --sidebar-ring: #1e6bff;
+
+  --surface-shadow: 0 1px 2px rgb(10 10 12 / 0.4);
+  --raised-shadow: 0 2px 4px rgb(10 10 12 / 0.4), 0 20px 48px -16px rgb(10 10 12 / 0.7);
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 4px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-brand-blue: #1e6bff;
+  --color-brand-mint: #19e3a1;
+  --color-brand-sky: #9cc9ff;
+
+  --shadow-surface: var(--surface-shadow);
+  --shadow-raised: var(--raised-shadow);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Solid card surface used by every panel. */
+@utility surface {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: var(--surface-shadow);
+}
+
+/* Floating surface: tooltips, menus, popovers. */
+@utility surface-raised {
+  background-color: var(--popover);
+  border: 1px solid var(--border);
+  box-shadow: var(--raised-shadow);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html,
+  body,
+  #root {
+    @apply h-full overflow-hidden;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01", "ss03";
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+  input,
+  textarea,
+  [data-selectable] {
+    user-select: text;
+  }
+  ::selection {
+    background: rgb(30 107 255 / 0.3);
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum", "cv11", "ss01";
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(155 157 164 / 0.3) transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    /* biome-ignore lint/complexity/noImportantStyles: must beat component-level transitions */
+    animation-duration: 0.01ms !important;
+    /* biome-ignore lint/complexity/noImportantStyles: must beat component-level transitions */
+    transition-duration: 0.01ms !important;
+  }
+}
